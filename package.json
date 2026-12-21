@@ -42,17 +42,17 @@
     "attw": "attw --pack . --profile esm-only"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "0.18.5",
-    "@changesets/cli": "3.0.3",
+    "@arethetypeswrong/cli": "0.18.6",
+    "@changesets/cli": "3.2.0",
     "@eslint/js": "10.0.1",
-    "@vitest/coverage-v8": "5.0.3",
-    "eslint": "10.12.0",
-    "prettier": "3.9.9",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
     "publint": "0.3.25",
     "typedoc": "0.28.20",
-    "typedoc-plugin-markdown": "4.13.1",
+    "typedoc-plugin-markdown": "4.14.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.71.1",
-    "vitest": "5.0.3"
+    "typescript-eslint": "8.76.0",
+    "vitest": "5.1.2"
   }
 }
